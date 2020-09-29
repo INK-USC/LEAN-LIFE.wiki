@@ -63,7 +63,7 @@ Normal User
 
 * If you have an explanation type set, the appropriate pop-up will appear to capture the explanation.
 
-![SA](https://github.com/INK-USC/LEAN-LIFE/blob/master/annotation/src/server/static/images/RE_Annotation.gif)
+![SA](https://github.com/INK-USC/LEAN-LIFE/blob/master/annotation/src/server/static/images/SA_Annotation.gif)
 
 ### How to provide a Trigger Explanation:
 
