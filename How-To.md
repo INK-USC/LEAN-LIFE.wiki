@@ -44,6 +44,8 @@ Normal User
 
 * If you have an explanation type set, the appropriate pop-up will appear to capture the explanation.
 
+![NER](https://github.com/INK-USC/LEAN-LIFE/blob/master/annotation/src/server/static/images/NER_Annotation.gif)
+
 ### How to annotate for the RE Task:
 
 * Select two entities, the first entity is the **Subject** of the Relation (the entity that is more central to the relation), while the second entity is the **Object** of the Relation (the entity that is associated with the subject). 
@@ -53,11 +55,15 @@ Normal User
 
 * If you have an explanation type set, the appropriate pop-up will appear to capture the explanation.
 
+![RE](https://github.com/INK-USC/LEAN-LIFE/blob/master/annotation/src/server/static/images/RE_Annotation.gif)
+
 ### How to annotate for the SA Task:
 
 * If recommendations are turned on, recommended labels are highlighted in red, otherwise simply select a label for the provided text.
 
 * If you have an explanation type set, the appropriate pop-up will appear to capture the explanation.
+
+![SA](https://github.com/INK-USC/LEAN-LIFE/blob/master/annotation/src/server/static/images/RE_Annotation.gif)
 
 ### How to provide a Trigger Explanation:
 
@@ -80,6 +86,8 @@ Normal User
      * Annotation: Corona is a LOC(ation)
      * Trigger: "lived in"
 
+![Trigger](https://github.com/INK-USC/LEAN-LIFE/blob/master/annotation/src/server/static/images/TR_Explanation.gif)
+
 ### How to provide a Natural Language Explanation:
 
 * Natural Language Explanations are written out reasons as to why you made a certain labeling decision. These reasons though must be parsable by the [NExT](https://github.com/INK-USC/NExT) parser, but we provide appropriate examples per task to help users write usable explanations.
@@ -100,3 +108,5 @@ Normal User
           1. The token  ','  appears between 'Louis Armstrong' and 'trumpet player'
           2. The token ',' appears to the right of 'trumpet player' by no more than 2 words
           3. There are no more than **5** words between 'Louis Armstrong' and 'trumpet player'
+
+![NL](https://github.com/INK-USC/LEAN-LIFE/blob/master/annotation/src/server/static/images/NL_Explanation.gif)
